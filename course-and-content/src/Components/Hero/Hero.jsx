@@ -82,10 +82,14 @@ const Hero = () => {
               internship experience, and receive structured placement training.
             </p>
 
-            <button className="primary-btn mt-10 flex items-center gap-2 text-lg">
+            <button
+            onClick={() => setOpenEnroll(true)}
+            
+            className="primary-btn mt-10 flex items-center gap-2 text-lg">
               Get Started
               <IoIosArrowRoundForward className="text-3xl" />
             </button>
+           {openEnroll && <EnrollForm close={() => setOpenEnroll(false)} />}
           </motion.div>
 
           {/* RIGHT */}

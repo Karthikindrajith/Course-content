@@ -70,6 +70,7 @@ const Footer = () => {
             <li>Frontend Development</li>
             <li>Backend Development</li>
             <li>Software Testing</li>
+            <li>Digital Marketing</li>
           </ul>
         </div>
 
@@ -92,7 +93,7 @@ const Footer = () => {
 
             <div className="flex items-center gap-3">
               <FaMapMarkerAlt className="text-primary" />
-              <span>Salem, Tamil Nadu, India</span>
+              <span>Coimbatore, Tamil Nadu, India</span>
             </div>
           </div>
 

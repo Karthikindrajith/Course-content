@@ -28,15 +28,15 @@ const EnrollForm = ({ close }) => {
     setLoading(true);
 
     try {
-      await axios.post(
-        "http://127.0.0.1:8000/api/enroll/",
-        form,
-        {
-          headers: {
-            "Content-Type": "application/json",
-          },
-        }
-      );
+  await axios.post(
+    "https://courseandcontent.com/api/enroll/",
+    form,
+    {
+      headers: {
+        "Content-Type": "application/json",
+      },
+    }
+  );
 
       setSuccess("Enrollment Successful ");
 

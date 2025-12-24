@@ -16,12 +16,12 @@ const About = () => {
       <Navbar />
 
       {/* ===== HERO ===== */}
-      <section style={styles.hero}>
-        <h1 style={styles.heroTitle}>
-          About <span style={{ color: "#fde047" }}>Us</span>
+      <section className="relative py-28 text-center bg-gradient-to-br from-slate-900 via-indigo-700 to-blue-700 text-white">
+        <h1 className="text-4xl md:text-5xl font-extrabold">
+          About <span className="text-yellow-300"> Us</span>
         </h1>
-        <p style={styles.heroSubtitle}>
-          Building future-ready digital solutions & industry-ready professionals
+        <p className="relative mt-6 text-lg md:text-xl max-w-2xl mx-auto opacity-90">
+          Building Powerful Digital Solutions That Shape the Future
         </p>
       </section>
 
@@ -41,7 +41,7 @@ const About = () => {
           </p>
         </section>
 
-        {/* ===== STATS (COUNTUP) ===== */}
+        {/* ===== STATS ===== */}
         <section style={styles.statsContainer}>
           {stats.map((item, i) => (
             <div key={i} style={styles.statBox}>
@@ -56,30 +56,31 @@ const About = () => {
 
         {/* ===== WHY CHOOSE US ===== */}
         <section style={styles.section}>
-          <h2 style={styles.heading}>Why Choose Us</h2>
-
+        <h2 className="text-4xl md:text-5xl font-extrabold mb-10">
+          Why Choose<span className="text-yellow-300"> Us</span>
+        </h2>
           <div style={styles.valueGrid}>
             {[
               {
                 title: "Industry Focused",
-                desc: "Real-time projects, live tools, and practical exposure.",
+                desc: "Hands-on real-time projects using modern tools.",
               },
               {
                 title: "Expert Mentors",
-                desc: "Learn from professionals with real industry experience.",
+                desc: "Learn directly from experienced industry professionals.",
               },
               {
                 title: "Career Growth",
-                desc: "Structured learning paths with placement guidance.",
+                desc: "Guided learning with placement & career support.",
               },
               {
                 title: "Quality Driven",
-                desc: "Clean code, scalable systems, and best practices.",
+                desc: "Clean, scalable code following best practices.",
               },
             ].map((item, i) => (
               <div key={i} style={styles.valueCard}>
-                <h4>{item.title}</h4>
-                <p>{item.desc}</p>
+                <h4 style={styles.valueTitle}>{item.title}</h4>
+                <p style={styles.valueDesc}>{item.desc}</p>
               </div>
             ))}
           </div>
@@ -88,15 +89,15 @@ const About = () => {
         {/* ===== MISSION / VISION ===== */}
         <section style={styles.boxContainer}>
           <div style={styles.box}>
-            <h3>Our Mission</h3>
+            <h3 style={styles.boxTitle}>Our Mission</h3>
             <p>
               To deliver innovative, affordable IT solutions while shaping
               professionals ready for real-world challenges.
             </p>
           </div>
 
-          <div style={styles.box}>
-            <h3>Our Vision</h3>
+          <div style={styles.boxAlt}>
+            <h3 style={styles.boxTitle}>Our Vision</h3>
             <p>
               To become a trusted global technology and training partner driven
               by excellence and innovation.
@@ -113,34 +114,9 @@ const About = () => {
 /* ================= STYLES ================= */
 
 const styles = {
-  hero: {
-    height: "70vh",
-    background:
-      "linear-gradient(135deg,#020617,#1e3a8a,#2563eb)",
-    color: "#fff",
-    display: "flex",
-    flexDirection: "column",
-    alignItems: "center",
-    justifyContent: "center",
-    textAlign: "center",
-    padding: "20px",
-  },
-
-  heroTitle: {
-    fontSize: "3.6rem",
-    fontWeight: "900",
-    marginBottom: "10px",
-  },
-
-  heroSubtitle: {
-    fontSize: "1.3rem",
-    opacity: 0.9,
-    maxWidth: "720px",
-  },
-
   page: {
     padding: "90px 20px",
-    background: "#f8fafc",
+    background: "linear-gradient(180deg,#f8fafc,#eef2ff)",
     fontFamily: "Poppins, sans-serif",
   },
 
@@ -150,15 +126,8 @@ const styles = {
     textAlign: "center",
   },
 
-  heading: {
-    fontSize: "2.6rem",
-    fontWeight: "800",
-    marginBottom: "50px",
-    color: "#0f172a",
-  },
-
   text: {
-    fontSize: "1.08rem",
+    fontSize: "1.1rem",
     color: "#334155",
     lineHeight: "1.9",
     marginBottom: "20px",
@@ -173,22 +142,24 @@ const styles = {
   },
 
   statBox: {
-    background: "rgba(255,255,255,0.9)",
-    backdropFilter: "blur(10px)",
-    padding: "40px",
-    borderRadius: "20px",
+    background: "rgba(255,255,255,0.95)",
+    padding: "42px",
+    borderRadius: "22px",
     textAlign: "center",
-    boxShadow: "0 20px 40px rgba(0,0,0,0.1)",
+    boxShadow: "0 25px 50px rgba(0,0,0,0.08)",
+    transition: "transform 0.3s ease",
   },
 
   statNumber: {
-    fontSize: "2.8rem",
+    fontSize: "3rem",
     fontWeight: "800",
-    color: "#2563eb",
+    background: "linear-gradient(135deg,#2563eb,#1e40af)",
+    WebkitBackgroundClip: "text",
+    color: "transparent",
   },
 
   statLabel: {
-    marginTop: "12px",
+    marginTop: "14px",
     color: "#475569",
     fontWeight: "600",
   },
@@ -201,10 +172,22 @@ const styles = {
 
   valueCard: {
     background: "#ffffff",
-    padding: "32px",
-    borderRadius: "18px",
-    textAlign: "left",
-    boxShadow: "0 15px 35px rgba(0,0,0,0.08)",
+    padding: "36px",
+    borderRadius: "20px",
+    boxShadow: "0 18px 40px rgba(0,0,0,0.08)",
+    transition: "all 0.3s ease",
+  },
+
+  valueTitle: {
+    fontSize: "1.3rem",
+    fontWeight: "700",
+    marginBottom: "10px",
+    color: "#0f172a",
+  },
+
+  valueDesc: {
+    color: "#475569",
+    lineHeight: "1.7",
   },
 
   boxContainer: {
@@ -216,12 +199,25 @@ const styles = {
   },
 
   box: {
-    background:
-      "linear-gradient(135deg,#2563eb,#1e40af)",
+    background: "linear-gradient(135deg,#2563eb,#1e40af)",
     color: "#ffffff",
-    padding: "45px",
-    borderRadius: "22px",
-    boxShadow: "0 25px 50px rgba(0,0,0,0.2)",
+    padding: "48px",
+    borderRadius: "26px",
+    boxShadow: "0 30px 60px rgba(0,0,0,0.25)",
+  },
+
+  boxAlt: {
+    background: "linear-gradient(135deg,#0f172a,#334155)",
+    color: "#ffffff",
+    padding: "48px",
+    borderRadius: "26px",
+    boxShadow: "0 30px 60px rgba(0,0,0,0.25)",
+  },
+
+  boxTitle: {
+    fontSize: "1.6rem",
+    fontWeight: "800",
+    marginBottom: "12px",
   },
 };
 

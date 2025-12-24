@@ -33,8 +33,8 @@ const Contact = () => {
     const phone = "917395814082";
 
     const msg = `
-Hello 👋
-New Contact Enquiry
+Hello 
+Welcome To Course And  Content 
 
 Name: ${form.name}
 Email: ${form.email}
@@ -54,12 +54,12 @@ Message: ${form.message}
       <Navbar />
 
       {/* HERO */}
-      <section className="py-28 text-center bg-gradient-to-br from-blue-900 via-indigo-800 to-blue-600 text-white">
+      <section className="relative py-28 text-center bg-gradient-to-br from-blue-900 via-indigo-800 to-blue-600 text-white">
         <h1 className="text-4xl md:text-5xl font-extrabold">
           Contact <span className="text-yellow-300">Us</span>
         </h1>
         <p className="mt-5 text-lg max-w-2xl mx-auto opacity-90">
-          Let’s talk about training, services & career growth.
+          Let’s talk about training, services, internships & career growth.
         </p>
       </section>
 
@@ -116,7 +116,7 @@ Message: ${form.message}
             {[
               { icon: <FaPhoneAlt />, text: "+91 73958 14082" },
               { icon: <FaEnvelope />, text: "info@courseandcontent.com" },
-              { icon: <FaMapMarkerAlt />, text: "Salem, Tamil Nadu" },
+              { icon: <FaMapMarkerAlt />, text: "Coimbatore, Tamil Nadu" },
             ].map((i, idx) => (
               <div
                 key={idx}

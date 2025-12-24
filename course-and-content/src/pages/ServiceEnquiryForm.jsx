@@ -29,8 +29,11 @@ const ServiceEnquiryForm = ({ close }) => {
     setLoading(true);
 
     try {
-      await axios.post("http://127.0.0.1:8000/api/service-enquiry/", form);
-      setSuccess("Request Sent Successfully ✅");
+     await axios.post(
+    "https://courseandcontent.com/api/service-enquiry/",
+    form
+  );
+      setSuccess("Request Sent Successfully ");
       setTimeout(close, 1500);
     } catch (error) {
       alert("Something went wrong");

@@ -19,7 +19,7 @@ SECRET_KEY = "django-insecure-bsil#*i#jvp=8^@j&*0j_v1e4an3c^%)(oqjyqefib)p8r3sd)
 DEBUG = True   # ✅ LOCAL DEVELOPMENT
 
 ALLOWED_HOSTS = [
-    '13.236.208.40'
+    # '13.236.208.40'
 ]
 
 
@@ -54,10 +54,10 @@ JAZZMIN_UI_TWEAKS = {
 }
 
 JAZZMIN_SETTINGS = {
-    "site_title": "Admin Panel",
+    "site_title": "Welcome to Course&Content",
     "site_header": "Admin Dashboard",
     "site_brand": "Course & Content",
-    "welcome_sign": "Welcome to Admin Panel",
+    "welcome_sign": "Welcome to Course&Content",
     "copyright": "© 2025 Course & Content",
 
     "icons": {

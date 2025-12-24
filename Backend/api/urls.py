@@ -8,7 +8,7 @@ urlpatterns = [
      path("service-enquiry/list/", service_enquiry_list),
     path('enroll_list/',enroll_list),
     path("enroll/course/<str:course>/", Enroll_Course),
-    path("Service-enquiry/service/<str:service",service_find)
+    path("Service-enquiry/service/<str:service>/",service_find)
 
 ]
 

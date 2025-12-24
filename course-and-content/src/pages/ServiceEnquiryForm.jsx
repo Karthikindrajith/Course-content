@@ -30,7 +30,7 @@ const ServiceEnquiryForm = ({ close }) => {
 
     try {
      await axios.post(
-    "https://courseandcontent.com/api/service-enquiry/",
+    "http://127.0.0.1:8000/api/service-enquiry/",
     form
   );
       setSuccess("Request Sent Successfully ");

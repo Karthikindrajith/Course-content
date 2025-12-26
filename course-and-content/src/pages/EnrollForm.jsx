@@ -29,7 +29,7 @@ const EnrollForm = ({ close }) => {
 
     try {
   await axios.post(
-    "http://127.0.0.1:8000/api/enroll/",
+    "http://13.236.208.40:8000/api/enroll/",
     form,
     {
       headers: {

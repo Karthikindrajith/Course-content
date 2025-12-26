@@ -13,7 +13,7 @@ import Footer from "../Components/Footer/Footer";
 
 
 import CEOImg from "../assets/ceo.jpeg";
-import COOImg from "../assets/good.jpeg";
+import COOImg from "../assets/Coo.jpeg";
 import WhatsAppFloat from "./WhatsAppFloat";
 
 const Contact = () => {

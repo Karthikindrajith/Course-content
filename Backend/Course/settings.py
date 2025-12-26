@@ -19,7 +19,10 @@ SECRET_KEY = "django-insecure-bsil#*i#jvp=8^@j&*0j_v1e4an3c^%)(oqjyqefib)p8r3sd)
 DEBUG = True   # ✅ LOCAL DEVELOPMENT
 
 ALLOWED_HOSTS = [
-    # '13.236.208.40'
+    '13.236.208.40',
+    "api.courseandcontent.com",
+    "localhost",
+    "127.0.0.1",
 ]
 
 
@@ -123,27 +126,27 @@ TEMPLATES = [
 # # --------------------------------------------------
 # # DATABASE (LOCAL SQLITE)
 # # --------------------------------------------------
-DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
-    }
-}
-# import pymysql
-
-# pymysql.install_as_MySQLdb()
-
-
 # DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.mysql',
-#         'NAME': 'courseandcontent',
-#         'USER': 'root',
-#         'PASSWORD': '123456',
-#         'HOST': 'localhost',   
-#         'PORT': '3306',       
+#     "default": {
+#         "ENGINE": "django.db.backends.sqlite3",
+#         "NAME": BASE_DIR / "db.sqlite3",
 #     }
 # }
+import pymysql
+
+pymysql.install_as_MySQLdb()
+
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'courseandcontent',
+        'USER': 'root',
+        'PASSWORD': '123456',
+        'HOST': 'localhost',   
+        'PORT': '3306',       
+    }
+}
 
 # --------------------------------------------------
 # PASSWORD VALIDATION

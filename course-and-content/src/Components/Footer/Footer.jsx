@@ -12,7 +12,7 @@ import {
 const Footer = () => {
   return (
     <footer className="bg-gradient-to-br from-[#0f172a] via-[#020617] to-black text-white pt-20">
-      <div className="container grid grid-cols-1 md:grid-cols-4 gap-14 pb-16">
+      <div className="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-14 pb-16 px-6">
 
         {/* ===== BRAND ===== */}
         <div>
@@ -27,43 +27,19 @@ const Footer = () => {
 
         {/* ===== QUICK LINKS ===== */}
         <div>
-          <h3 className="text-xl font-semibold mb-5 text-white">
-            Quick Links
-          </h3>
+          <h3 className="text-xl font-semibold mb-5">Quick Links</h3>
           <ul className="space-y-3 text-gray-400">
-            <li>
-              <Link to="/" className="hover:text-primary transition">
-                Home
-              </Link>
-            </li>
-            <li>
-              <Link to="/courses" className="hover:text-primary transition">
-                Courses
-              </Link>
-            </li>
-            <li>
-              <Link to="/services" className="hover:text-primary transition">
-                Services
-              </Link>
-            </li>
-            <li>
-              <Link to="/placements" className="hover:text-primary transition">
-                Placements
-              </Link>
-            </li>
-            <li>
-              <Link to="/contact" className="hover:text-primary transition">
-                Contact
-              </Link>
-            </li>
+            <li><Link to="/" className="hover:text-primary">Home</Link></li>
+            <li><Link to="/courses" className="hover:text-primary">Courses</Link></li>
+            <li><Link to="/services" className="hover:text-primary">Services</Link></li>
+            <li><Link to="/placements" className="hover:text-primary">Placements</Link></li>
+            <li><Link to="/contact" className="hover:text-primary">Contact</Link></li>
           </ul>
         </div>
 
         {/* ===== COURSES ===== */}
         <div>
-          <h3 className="text-xl font-semibold mb-5 text-white">
-            Our Courses
-          </h3>
+          <h3 className="text-xl font-semibold mb-5">Our Courses</h3>
           <ul className="space-y-3 text-gray-400">
             <li>Python Full Stack</li>
             <li>MERN Stack</li>
@@ -76,9 +52,7 @@ const Footer = () => {
 
         {/* ===== CONTACT ===== */}
         <div>
-          <h3 className="text-xl font-semibold mb-5 text-white">
-            Contact Us
-          </h3>
+          <h3 className="text-xl font-semibold mb-5">Contact Us</h3>
 
           <div className="space-y-4 text-gray-400">
             <div className="flex items-center gap-3">
@@ -99,13 +73,30 @@ const Footer = () => {
 
           {/* ===== SOCIAL ICONS ===== */}
           <div className="flex gap-4 mt-6">
-            <a className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-primary hover:scale-110 transition">
+            <a
+              href="https://www.facebook.com/courseandcontent"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-primary hover:scale-110 transition"
+            >
               <FaFacebookF />
             </a>
-            <a className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-primary hover:scale-110 transition">
+
+            <a
+              href="https://www.instagram.com/courseandcontent"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-primary hover:scale-110 transition"
+            >
               <FaInstagram />
             </a>
-            <a className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-primary hover:scale-110 transition">
+
+            <a
+              href="https://www.linkedin.com/company/courseandcontent"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-primary hover:scale-110 transition"
+            >
               <FaLinkedinIn />
             </a>
           </div>
